@@ -5,3 +5,14 @@ We are continuing to build upon the Trace Labs OSINT VM and welcome any and all 
 
 # Licenses
 This Linux Distribution is a modified version of Kali Linux which is developed by Offensive Security and contains free and non-free packages. See https://www.kali.org/docs/policy/kali-linux-open-source-policy/ for licensing details. Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.
+
+# Requirements
+The virtual machine is currently pre-allocated with 4G of RAM, 4 CPU cores and 40G disk space. It requires a 64-bit processor.
+
+Your computer should have the following specifications:
+OS: Windows 10 x64 / Mac OS X / Linux Distribution x64
+Processor: Intel Core i3 2.5 Ghz or AMD Phenom II 2.6 Ghz or greater
+Memory: 8 Gigabytes of RAM
+More than 40G of disk space free
+
+If there are not enough resources allocated to the Virtual Machine it will run slowly or hang, particularly when running multiple browser tabs.
