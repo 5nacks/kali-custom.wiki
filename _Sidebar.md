@@ -1,1 +1,6 @@
-www.tracelabs.org/initatives/osint-vm 
+Credits:
+@katniss-melb
+@5nacks
+@clerkofcourse
+@humanDecoded
+@lowprivs
