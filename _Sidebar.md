@@ -1,1 +1,6 @@
-**Trace Labs OSINT Linux Distribution based on [Kali](http://www.kali.org) by Offensive Security**
+* [Home](home)
+* Help & Support
+* Installation
+* Running the Virtual Machine
+* Tools & Features
+* Troubleshooting
