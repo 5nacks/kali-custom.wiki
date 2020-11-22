@@ -1,8 +1,1 @@
-Version 1.1
-
-Credits:
-* @katniss-melb
-* @5nacks
-* @clerkofcourse
-* @humanDecoded
-* @lowprivs
+Trace Labs OSINT Linux Distribution based on [Kali](kali.org) by Offensive Security
