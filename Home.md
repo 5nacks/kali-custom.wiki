@@ -1,3 +1,7 @@
+Trace Labs OSINT VM
+
+![](https://user-images.githubusercontent.com/23207476/99865509-235c4500-2bfa-11eb-89fe-70d6685e1454.png)
+
 # Introduction
 The Trace Labs team has set out to create a specialized OSINT VM specifically to bring together the most effective OSINT tools and customized scripts we saw being used during our Search Party CTF’s. Inspired by the popular Buscador VM by Michael Bazzell, the Trace Labs OSINT VM was built in a similar way, to enable OSINT investigators participating in the Trace Labs Search Party CTFs a quick way to get started and have access to the most popular OSINT tools and scripts all neatly packaged under one roof.
 
@@ -5,6 +9,8 @@ We are continuing to build upon the Trace Labs OSINT VM and welcome any and all 
 
 # Licenses
 This Linux Distribution is a modified version of Kali Linux which is developed by Offensive Security and contains free and non-free packages. See https://www.kali.org/docs/policy/kali-linux-open-source-policy/ for licensing details. Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.
+
+Tools
 
 # Requirements
 The virtual machine is currently pre-allocated with 4G of RAM, 4 CPU cores and 40G disk space. It requires a 64-bit processor.
