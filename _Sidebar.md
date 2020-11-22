@@ -1,1 +1,1 @@
-Trace Labs OSINT Linux Distribution based on [Kali](kali.org) by Offensive Security
+Trace Labs OSINT Linux Distribution based on [Kali](http://www.kali.org) by Offensive Security
