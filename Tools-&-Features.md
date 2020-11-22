@@ -1,6 +1,9 @@
 The distribution includes the following tools and features:
 
-# Domains
+**Bookmarks**
+https://github.com/5nacks/OSINTBookmarks
+
+**Domains**
 Sublist3r
 
 # Downloaders
@@ -10,19 +13,19 @@ Spiderpig
 WebHTTrack Website Copier
 Youtube-DL
 
-Browsers
+**Browsers**
 Chromium Web Browser
 Firefox ESR
 Tor Browser
 
-# Email
+****Email
 Buster
 H8mail
 Infoga
 OSINT-Search
 theHarvester
 
-# Data Analysis
+****Data Analysis
 DumpsterDiver 
 Exifprobe 
 Exifscan
