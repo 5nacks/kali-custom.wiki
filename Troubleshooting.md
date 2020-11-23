@@ -23,9 +23,7 @@ https://www.howtogeek.com/213795/how-to-enable-intel-vt-x-in-your-computers-bios
 
 
 ### The screen is hard to read 
-On high definition monitors the virtual machine may appear to be hard to read. Please refer to this guide:
-
-https://www.kali.org/docs/general-use/hidpi/
+On high definition monitors the virtual machine may appear to be hard to read. Please refer to this guide: https://www.kali.org/docs/general-use/hidpi/
 
 
 ### Failed to import appliance. Code:  NS_ERROR_INVALID_ARG(0x80070057)
@@ -33,9 +31,6 @@ https://www.kali.org/docs/general-use/hidpi/
 If you encounter a message in VirtualBox that it failed to import appliance, there is not enough space on the disk. Refer to the VM specs and make sure there’s enough hard disk space.  
 
 
-### I have a high-resolution screen but everything is tiny and difficult to read.  
-
-Try the steps documented in this link: https://www.kali.org/docs/general-use/hidpi/
 
 
 
