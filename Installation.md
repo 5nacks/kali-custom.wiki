@@ -24,26 +24,28 @@ You can find instructions on how to do this here:
 https://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html
 
 ### VMWare Fusion
-Step 1: Go to File>Import. Choose the OVA file you’ve downloaded.  
+**Step 1:** Go to File>Import. Choose the OVA file you’ve downloaded.  
 
-Step 2: Once you’ve selected the OVA file, click Continue.  
+**Step 2:** Once you’ve selected the OVA file, click Continue.  
 [[images/VMWare_Fusion_step_2.png]]
 
-Step 3: Save the virtual machine.  
+**Step 3:** Save the virtual machine.  
 [[images/VMWare_Fusion_step_3.png]]
 
-Note: If you encounter the message that the import failed because the OVA file did not pass OVF specification conformance or virtual hardware compliance checks, just click Retry.  
+_**Note:**_ If you encounter the message that the import failed because the OVA file did not pass OVF specification conformance or virtual hardware compliance checks, just click Retry.  
+[[images/Retry_OVF_spec_msg_VMWare_Fusion.png]]  
 
-Step 4: If you want to change the default virtual machine settings, click Customize Settings. Otherwise, just click Finish.  
+**Step 4:** If you want to change the default virtual machine settings, click Customize Settings. Otherwise, just click Finish.  
 [[images/VMWare_Fusion_Finish.png]]
 
 ### VMWare Workstation Pro
-Step 1: Go to File> Open. Select the OVA you have downloaded.  
+**Step 1:** Go to File> Open. Select the OVA you have downloaded.  
 
-Step 2: Choose the OVA file you’ve downloaded.  
+**Step 2:** Choose the OVA file you’ve downloaded.  
 
-Note: If you encounter the message that the import failed because the OVA file did not pass OVF specification conformance or virtual hardware compliance checks, just click Retry.  
+_**Note:**_ If you encounter the message that the import failed because the OVA file did not pass OVF specification conformance or virtual hardware compliance checks, just click Retry.  
+[[images/Retry_OVF_spec_msg_VMWare_Workstation.png]]  
 
-Step 3: Wait for a few minutes for the importing to complete. Once it is completed, you will see it saved in your VMWare Workstation and you can use the green play button to start it. 
+**Step 3:** Wait for a few minutes for the importing to complete. Once it is completed, you will see it saved in your VMWare Workstation and you can use the green play button to start it. 
 
 
