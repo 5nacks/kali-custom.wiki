@@ -7,7 +7,7 @@ You can use VirtualBox or VMWare.
 If you don’t have a virtualization software, you can download the latest from VirtualBox here:
 https://www.virtualbox.org/wiki/Downloads
 
-If you have VMWare installed, the instructions on how to import the OVA file is found in the sections below.
+If you have VMWare installed, the instructions on how to import the OVA file are found in the sections below.
 
 
 ##  Download the OVA
