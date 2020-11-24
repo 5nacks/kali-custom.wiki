@@ -24,10 +24,14 @@ If so, it means you need to enable virtualization in your BIOS. https://www.howt
 ## The screen is hard to read 
 On high definition monitors the virtual machine may appear to be hard to read. Please refer to this guide: https://www.kali.org/docs/general-use/hidpi/  
   
-  
+
 ## Failed to import appliance. Code:  NS_ERROR_INVALID_ARG(0x80070057) 
 If you encounter a message in VirtualBox that it failed to import appliance, there is not enough space on the disk. Refer to the VM specs and make sure there’s enough hard disk space.  
-
+  
+  
+## After importing the OVA in VirtualBox, it quits. 
+The message below is from an older version of VirtualBox. The current OVA is compatible with VirtualBox version 6.1.16. Update your version of VirtualBox.   
+[[images/Virtual_Box_v6_1_14_Quit.png]]
 
 
 
