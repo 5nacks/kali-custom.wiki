@@ -4,6 +4,7 @@
 * [The screen is hard to read.](#hardtoread)
 * [Failed to import appliance. Code:  NS_ERROR_INVALID_ARG(0x80070057)](#failedtoimport)
 * [After importing the OVA in VirtualBox, it quits.](#vbquits)
+* [VirtualBox error message on Mac OS: “Kernel driver not installed (rc=-1908)"](#rc1908)
 
 # The virtual machine is running slowly! <a name=“slowvm”/>
 
@@ -37,7 +38,12 @@ If you encounter a message in VirtualBox that it failed to import appliance, the
   
 # After importing the OVA in VirtualBox, it quits. <a name=“vbquits”/>
 The message below is from an older version of VirtualBox. The current OVA is compatible with VirtualBox version 6.1.16. Update your version of VirtualBox.   
-[[images/Virtual_Box_v6_1_14_Quit.png]]
+[[images/Virtual_Box_v6_1_14_Quit.png]] 
+  
+  
+# VirtualBox error message on Mac OS: “Kernel driver not installed (rc=-1908)" <a name="rc1908"/>
+If it is the first time that you are using VirtualBox on your Mac OS, you may encounter this error message when you're setting up your first VM. This means that the privacy settings in your Mac OS is preventing the Virtual Box application from loading. You need to go to the System Preferences > Security and Privacy. Under the General tab of the Security and Privacy settings, you should see text that states "System software from developer "Oracle America, Inc." was blocked from loading.” Click the “Allow” button. 
+[[images/VB_kernel_driver_not_installed.png]] 
 
 
 
