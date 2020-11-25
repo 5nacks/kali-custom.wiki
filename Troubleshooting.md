@@ -5,6 +5,7 @@
 * [Failed to import appliance. Code:  NS_ERROR_INVALID_ARG(0x80070057)](#failedtoimport)
 * [After importing the OVA in VirtualBox, it quits.](#vbquits)
 * [VirtualBox error message on Mac OS: “Kernel driver not installed (rc=-1908)"](#rc1908)
+* [I'm getting an error when trying to use Twint.](#twinterror) 
 
 # The virtual machine is running slowly! <a name=“slowvm”/>
 
@@ -46,6 +47,6 @@ If it is the first time that you are using VirtualBox on your Mac OS, you may en
 [[images/VB_kernel_driver_not_installed.png]] 
 
 
-
-
-
+# I'm getting an error when trying to use Twint. <a name="twinterror"/>
+You can run the update from the desktop by installing from Github. Use the following command:  
+`pip3 install --user --upgrade git+https://github.com/twintproject/twint`
