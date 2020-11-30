@@ -6,6 +6,7 @@
 * [After importing the OVA in VirtualBox, it quits.](#vbquits)
 * [VirtualBox error message on Mac OS: “Kernel driver not installed (rc=-1908)"](#rc1908)
 * [I'm getting an error when trying to use Twint.](#twinterror) 
+* [I can't copy and paste from the host OS to the TL VM in VirtualBox.](#clipboard)
 
 # The virtual machine is running slowly! <a name=“slowvm”/>
 
@@ -44,11 +45,18 @@ The message below is from an older version of VirtualBox. The current OVA is com
   
 # VirtualBox error message on Mac OS: “Kernel driver not installed (rc=-1908)" <a name="rc1908"/>
 If it is the first time that you are using VirtualBox on your Mac OS, you may encounter this error message when you're setting up your first VM. This means that the privacy settings in your Mac OS is preventing the Virtual Box application from loading. You need to go do the following:  
-Step 1: Go to the System Preferences > Security and Privacy.  
-Step 2: Under the General tab of the Security and Privacy settings, you should see text that states "System software from developer "Oracle America, Inc." was blocked from loading.” Click the “Allow” button. 
+**Step 1:** Go to the System Preferences > Security and Privacy.  
+**Step 2:** Under the General tab of the Security and Privacy settings, you should see text that states "System software from developer "Oracle America, Inc." was blocked from loading.” Click the “Allow” button.  
 [[images/VB_kernel_driver_not_installed_2.png]] 
 
 
 # I'm getting an error when trying to use Twint. <a name="twinterror"/>
 You can run the update from the desktop by installing from Github. Use the following command:  
 `pip3 install --user --upgrade git+https://github.com/twintproject/twint`
+
+
+# I can't copy and paste from the host OS to the TL VM in VirtualBox. <a name="clipboard"/>
+You need to change the clipboard settings to bidirectional.  
+**Step 1:** Go to Settings.  
+**Step 2:** Go to General, then click on the Advanced tab.  
+[[images/Virtual_Box_Clipboard.jpg]]
