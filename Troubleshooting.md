@@ -44,7 +44,7 @@ The message below is from an older version of VirtualBox. The current OVA is com
   
 # VirtualBox error message on Mac OS: “Kernel driver not installed (rc=-1908)" <a name="rc1908"/>
 If it is the first time that you are using VirtualBox on your Mac OS, you may encounter this error message when you're setting up your first VM. This means that the privacy settings in your Mac OS is preventing the Virtual Box application from loading. You need to go to the System Preferences > Security and Privacy. Under the General tab of the Security and Privacy settings, you should see text that states "System software from developer "Oracle America, Inc." was blocked from loading.” Click the “Allow” button. 
-[[images/VB_kernel_driver_not_installed.png]] 
+[[images/VB_kernel_driver_not_installed_2.png]] 
 
 
 # I'm getting an error when trying to use Twint. <a name="twinterror"/>
